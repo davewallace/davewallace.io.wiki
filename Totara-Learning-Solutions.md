@@ -10,7 +10,7 @@ What do we get under a heading?
 * two
 * three
 
-> Dave collaborated well and introduce many improvements to our products.
+> Dave collaborated well and introduced many improvements to our products.
 
 ```
 tags:Front End Development,User Experience,User Interface Design

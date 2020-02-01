@@ -23,7 +23,7 @@ With this role I was looking to keep my technical skills sharp, this included:
 > Anonymous (true, I promise)
 
 ```
-tags:Front End Development,User Experience,User Interface Design
+tags:Front-end development,UX,UI Design,Accessibility,Web Performance
 ```
 
 ```

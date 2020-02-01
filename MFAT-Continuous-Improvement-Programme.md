@@ -23,7 +23,7 @@ The list is long but here's a summary:
 > Nathan Blewitt, Programme Manager
 
 ```
-tags:Front End Development,User Experience,User Interface Design,Production Management,Team Leadership,Art Direction
+tags:UX,UI Design,Front-end Development,Production Management,Art Direction
 ```
 
 ```
